@@ -1,0 +1,35 @@
+.card {
+    background-color: rgb(4, 88, 22);
+    min-height: 120px;
+    border-radius: 12px;
+    display: flex;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+}
+
+.card-left {
+    min-height: 100%;
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.card-right {
+    padding-top: 8px;
+    min-height: 100%;
+    width: 80%;
+}
+
+.profile-image {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+}
+
+.card-timestamp {
+    font-size: 12px;
+    margin-bottom: 8px;
+    color: rgba(255, 255, 255, 0.659);
+}

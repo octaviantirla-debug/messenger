@@ -1,0 +1,57 @@
+[
+  {
+    "image": "./assets/images/Img1.jpg",
+    "name": "John Doe",
+    "timestamp": "10 minutes ago",
+    "text": "Have you seen the new design?"
+  },
+
+  {
+    "image": "./assets/images/Img2.jpg",
+    "name": "Lisa Carter",
+    "timestamp": "9 minutes ago",
+    "text": "You mean the one with the new logo?"
+  },
+
+  {
+    "image": "./assets/images/Img3.jpg",
+    "name": "Yu Li",
+    "timestamp": "8 minutes ago",
+    "text": "Yes, I saw it."
+  },
+
+  {
+    "image": "./assets/images/Img4.jpg",
+    "name": "Joe Smith",
+    "timestamp": "7 minutes ago",
+    "text": "He means the whole design including the logo, the new fonts, the colors, the interface, and so on..."
+  },
+
+  {
+    "image": "./assets/images/Img5.jpg",
+    "name": "Michelle Johnson",
+    "timestamp": "6 minutes ago",
+    "text": "I think it is great!"
+  },
+
+  {
+    "image": "./assets/images/Img6.jpg",
+    "name": "Johannes Müller",
+    "timestamp": "5 minutes ago",
+    "text": "I agree!"
+  },
+
+  {
+    "image": "./assets/images/Img7.jpg",
+    "name": "Sarah Powell",
+    "timestamp": "3 minutes ago",
+    "text": "From my perspective it is even better than before."
+  },
+
+  {
+    "image": "./assets/images/Img8.jpg",
+    "name": "Amelie Trufeau",
+    "timestamp": "2 minutes ago",
+    "text": "Probably because it is more modern and user-friendly. At least for me."
+  }
+]
